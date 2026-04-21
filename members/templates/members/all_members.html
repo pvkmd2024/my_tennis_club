@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    {% extends "members/master.html" %}
+<head>
+{% block title %}
+Members List
+{% endblock %}
+</head>
+<body>
+{% block content %}
+
+<h3>Members</h3>
+
+<ul>
+    {% for x in mymembers %}
+        <li>
+            <a href="/members/details/{{ x.id }}">
+                {{ x.firstname }} {{ x.lastname }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
+
+<p>Check out all our <a href="/members">members</a></p>
+
+{% endblock %}
+</body>
+</html>

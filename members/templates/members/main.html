@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>{% block title %}My Tennis Club{% endblock %}</title>
+    </head>
+    <body>
+        <h1>My Tennis Club</h1>
+
+        <h3>Members</h3>
+
+  <ul>
+    {% for x in mymembers %}
+      <li><a href="details/{{ x.id }}">{{ x.firstname }} {{ x.lastname }}</a></li>
+    {% endfor %}
+  </ul>
+
+{% endblock %}
+  <p>Check out all our <a href="members/">members</a></p>
+  
+{% endblock %}
+</body>
+</html>
